@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.venv
+frontend/node_modules
+frontend/dist
+frontend/test-results
+frontend/playwright-report
+schema.sql
+*.docx
+README.md

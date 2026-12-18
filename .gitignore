@@ -1,0 +1,24 @@
+# env
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# node
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.vite/
+
+# local databases / IDE
+*.sqlite3
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
